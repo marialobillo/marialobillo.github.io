@@ -1,9 +1,4 @@
-I"�=<div class="space-y-2 mb-8">
-  <h1 class="text-4xl font-bold">Technical Blog</h1>
-  <p class="text-gray-400 text-lg">Writing about software architecture, backend systems, and building scalable applications.</p>
-</div>
-
-<div class="border-t border-gray-800 pt-8"></div>
+I"�<<div class="border-t border-gray-800 pt-8"></div>
 
 <div class="space-y-12 mt-8">
 
@@ -16,8 +11,7 @@
   <div class="text-sm text-gray-500 mb-3">
     October 03, 2026
   </div>
-  <p class="text-gray-400 mb-3">One partition, one consumer: watching Kafka share the work
-</p>
+  <p class="text-gray-400 mb-3">I’ve read the same sentence about Kafka a hundred times: “a consumer group splits the partitions between its consumers, and rebalances when one joins or...</p>
   
 </article>
 
@@ -30,8 +24,7 @@
   <div class="text-sm text-gray-500 mb-3">
     September 10, 2026
   </div>
-  <p class="text-gray-400 mb-3">From “I want a blue shirt in size M” to a real order line
-</p>
+  <p class="text-gray-400 mb-3">Most checkout flows assume the user already knows exactly what they want in the catalog’s own terms: an exact size, an exact color, a SKU....</p>
   
 </article>
 
@@ -44,7 +37,7 @@
   <div class="text-sm text-gray-500 mb-3">
     June 14, 2026
   </div>
-  <p class="text-gray-400 mb-3">It is a sunday in June, the fresh air is dancing through the house. That particular moment of the day that everything is calm and easy, and you feel in peace, and you could feel just in love with the...</p>
+  <p class="text-gray-400 mb-3">It is a sunday in June, the fresh air is dancing through the house. That particular moment of the day that everything is calm and...</p>
   
 </article>
 
@@ -57,10 +50,7 @@
   <div class="text-sm text-gray-500 mb-3">
     January 07, 2026
   </div>
-  <p class="text-gray-400 mb-3">While building the auth layer for a document management platform I was working on, 
-I ran into a question that sounds simple 
-but isn’t: what actually happens when a user logs out?
-</p>
+  <p class="text-gray-400 mb-3">While building the auth layer for a document management platform I was working on, I ran into a question that sounds simple but isn’t: what...</p>
   
 </article>
 
@@ -73,7 +63,7 @@ but isn’t: what actually happens when a user logs out?
   <div class="text-sm text-gray-500 mb-3">
     December 20, 2025
   </div>
-  <p class="text-gray-400 mb-3">Last year I was working on an application that needed an auth system with role-based access control (RBAC). You know, the typical scenario: you have an app and you want to put it in production, so you need login/register and...</p>
+  <p class="text-gray-400 mb-3">Last year I was working on an application that needed an auth system with role-based access control (RBAC). You know, the typical scenario: you have...</p>
   
 </article>
 
@@ -86,8 +76,7 @@ but isn’t: what actually happens when a user logs out?
   <div class="text-sm text-gray-500 mb-3">
     September 27, 2025
   </div>
-  <p class="text-gray-400 mb-3">When you’re starting a new backend project, one of the first questions you face is: monolith or microservices? It’s tempting to reach for the latest patterns, but the right answer depends entirely on your constraints.
-</p>
+  <p class="text-gray-400 mb-3">When you’re starting a new backend project, one of the first questions you face is: monolith or microservices? It’s tempting to reach for the latest...</p>
   
 </article>
 

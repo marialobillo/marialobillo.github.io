@@ -1,6 +1,4 @@
-I"r<h1 id="one-partition-one-consumer-watching-kafka-share-the-work">One partition, one consumer: watching Kafka share the work</h1>
-
-<p>I’ve read the same sentence about Kafka a hundred times: “a consumer group splits the partitions between its consumers, and rebalances when one joins or leaves.” I believed it. But I had never watched it happen. So I stopped reading and ran it.</p>
+I"�<p>I’ve read the same sentence about Kafka a hundred times: “a consumer group splits the partitions between its consumers, and rebalances when one joins or leaves.” I believed it. But I had never watched it happen. So I stopped reading and ran it.</p>
 
 <p>Quick context: my topic orderbook.raw has 6 partitions, and the key of every message is the trading symbol, so every BTCUSDT update always lands on the same partition. My calc service reads that topic as a consumer group called calc.</p>
 

@@ -4,13 +4,15 @@
 :root {
   color-scheme: light dark;
 
-  /* Palette "arena" (sand + terracotta). Format: light-dark(light, dark) */
-  --bg: light-dark(#f0f3e0, #181b12);
-  --text: light-dark(#252a1b, #e8edd6);
-  --muted: light-dark(#5e6547, #a5ad8c);
-  --accent: light-dark(#55761c, #b9d66e);
-  --line: light-dark(#dde3c6, #2c3122);
-  --code-bg: light-dark(#e7ecd2, #20241a);;
+    /* Palette "mantequilla". Format: light-dark(light, dark) */
+  --bg: light-dark(#fff1c9, #1d1511);
+  --text: light-dark(#4a2c21, #f6e9c8);
+  --title: light-dark(#4a2c21, #fff1c9);
+  --muted: light-dark(#7a5a4c, #b9a58a);
+  --accent: light-dark(#f2557a, #ff7d9c);
+  --soft: light-dark(#abc66c, #3a4a1f);
+  --line: light-dark(#ecdca8, #35271f);
+  --code-bg: var(--soft);
 
   /* Layout and type: change these to resize the whole site */
   --page-width: 52rem;   /* overall column */
@@ -54,7 +56,7 @@ body {
 }
 body > main { flex: 1; }
 
-::selection { background: var(--accent); color: var(--bg); }
+::selection { background: var(--soft); color: var(--text); }}
 
 a {
   color: inherit;
@@ -63,7 +65,8 @@ a {
   text-decoration-thickness: 1px;
   text-underline-offset: 4px;
 }
-a:hover { color: var(--accent); text-decoration-thickness: 2px; }
+h1 a, h2 a, h3 a, .post-list a { color: var(--title); }
+.post-list a:hover { color: var(--accent); }
 
 /* Header */
 .site-header {
@@ -74,7 +77,7 @@ a:hover { color: var(--accent); text-decoration-thickness: 2px; }
   gap: .5rem 1rem;
   padding-bottom: 5rem;
 }
-.site-name { font-weight: 500; text-decoration: none; }
+.site-name { font-weight: 500; text-decoration: none; color: var(--title); }
 .site-name:hover { color: var(--text); }
 .site-nav {
   display: flex;
@@ -89,7 +92,7 @@ a:hover { color: var(--accent); text-decoration-thickness: 2px; }
 .site-nav a[aria-current] { color: var(--text); }
 
 /* Headings and text */
-h1, h2, h3 { line-height: 1.25; font-weight: 500; margin: 2.5rem 0 .875rem; }
+h1, h2, h3 { color: var(--title); line-height: 1.25; font-weight: 500; margin: 2.5rem 0 .875rem; }
 h1 { font-size: 2rem; margin-top: 0; }
 h2 { font-size: 1.5rem; }
 h3 { font-size: 1.25rem; }
